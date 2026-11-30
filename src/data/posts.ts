@@ -4076,7 +4076,7 @@ export const posts: Post[] = [
       { label: 'Carpet flooring & installation', href: '/services/carpet/' },
       { label: 'Luxury vinyl plank (LVP) flooring', href: '/services/vinyl-click/' },
       { label: 'Choosing carpet in Oklahoma City', href: '/blog/choosing-carpet-oklahoma-city/' },
-      { label: 'Carpet pad explained', href: '/blog/carpet-pad-guide-okc/' },
+      { label: 'Carpet vs. luxury vinyl plank', href: '/blog/carpet-vs-luxury-vinyl-plank-okc/' },
       { label: 'Book a free in-home estimate', href: '/book/' },
     ],
     metaTitle: 'Best Flooring for Bedrooms: Carpet vs. LVP vs. Wood | Floors To You',
@@ -6133,6 +6133,125 @@ export const posts: Post[] = [
     metaTitle: 'Vinyl or Laminate Floor Separating or Peaking? | Floors To You',
     metaDescription:
       'Why click-lock vinyl plank and laminate floors separate, peak at the seams, sound hollow or click in Oklahoma homes, what to do about it, and when to call.',
+  },
+  {
+    slug: 'carpet-vs-luxury-vinyl-plank-okc',
+    title: 'Carpet vs. Luxury Vinyl Plank: Which Is Right for Your OKC Home?',
+    category: 'Comparison',
+    excerpt:
+      'Carpet is softer, warmer and quieter. Luxury vinyl plank is waterproof and wipes clean. Here is how the two really compare on comfort, pets, cleaning, noise and cost, and how to decide room by room.',
+    hero: '/images/photos/carpet/collageofhardwoodlvptileandcarpet.webp',
+    heroAlt: 'Side-by-side samples of carpet, luxury vinyl plank, hardwood and tile flooring',
+    datePublished: '2026-11-30',
+    dateModified: '2026-11-30',
+    readMinutes: 7,
+    intro:
+      `Carpet and luxury vinyl plank (LVP) are the two floors we install most often in Oklahoma City homes, and they are close to opposites. Carpet is soft, warm and quiet. LVP is hard, waterproof and wipes clean. Most homeowners are not really choosing one for the whole house. They are deciding which rooms get which. Here is how the two compare on the things that matter day to day, and where each one wins.`,
+    sections: [
+      {
+        heading: 'The short answer',
+        paragraphs: [
+          `If a room sees water, food, mud or pet accidents, LVP is usually the better floor. If a room is where you sit on the floor, sleep, or want things quiet and warm, carpet usually wins. Kitchens, bathrooms, laundry rooms, entryways and main living areas lean toward LVP. Bedrooms, bonus rooms and many staircases lean toward carpet.`,
+          `Plenty of OKC homes end up with both: LVP across the main floor and wet rooms, and carpet in the bedrooms. That split is common because it puts each floor where its strengths matter most.`,
+        ],
+      },
+      {
+        heading: 'Comfort, warmth and noise',
+        paragraphs: [
+          `Carpet over a good pad is the most comfortable floor to stand, sit and play on. It feels warmer underfoot on cold winter mornings, it softens a fall, and it absorbs sound, so footsteps, voices and TV noise do not carry the way they do across a hard floor. In an upstairs bedroom or a bonus room over the living room, that difference is easy to hear.`,
+          `LVP is harder and cooler, though rigid-core planks over a quality underlayment are more comfortable and quieter than older thin vinyl. WPC (wood-plastic core) feels a little warmer and softer than SPC (stone-plastic core). Area rugs close most of the comfort gap in living rooms and bedrooms, and many homeowners like the flexibility of a hard floor with a rug they can replace. Our <a href="/blog/carpet-pad-guide-okc/">carpet pad guide</a> explains how pad choice changes the feel of carpet.`,
+        ],
+      },
+      {
+        heading: 'Water, spills and pets',
+        paragraphs: [
+          `This is where LVP pulls clearly ahead. Rigid-core vinyl is waterproof, so a spilled drink, a dog bowl, a leaking washer hose or wet boots will not damage the planks. Spills sit on the surface until you wipe them up.`,
+          `Carpet handles spills better than it used to. Pet-rated lines like SmartStrand, PetProof and LifeProof carry lifetime pet stain and odor warranties, and a moisture-barrier pad keeps accidents in the carpet where they can be cleaned instead of soaking into the pad. Even so, carpet needs prompt cleanup, and repeated accidents in the same spot are harder to live with on carpet than on a floor you can mop. For a house with an older dog, a puppy or a litter box, LVP in the main living areas is usually the less stressful choice. Our guide to <a href="/blog/best-flooring-pets-kids-high-traffic-okc/">flooring for pets, kids and high traffic</a> goes deeper.`,
+        ],
+      },
+      {
+        heading: 'Cleaning and allergies',
+        paragraphs: [
+          `LVP is the easier floor to keep clean. Sweep or vacuum, then damp-mop with a vinyl-safe cleaner. There is no fiber for dust, dander or pollen to settle into, which is why hard floors are usually recommended for allergy sufferers.`,
+          `Carpet takes more regular care: vacuuming traffic lanes twice a week, blotting spills right away, and a deep clean every 12 to 18 months to protect the warranty. Carpet holds dust and allergens until they are vacuumed out, so a good vacuum with a sealed HEPA filter matters. Our posts on <a href="/blog/carpet-cleaning-care-okc/">caring for carpet</a> and <a href="/blog/how-to-clean-luxury-vinyl-plank-okc/">caring for LVP</a> cover the routines, and our guide to <a href="/blog/best-flooring-for-allergies-okc/">flooring for allergies</a> explains the tradeoffs.`,
+        ],
+      },
+      {
+        heading: 'Durability and how each one ages',
+        paragraphs: [
+          `Both floors can last many years. They just wear differently. Carpet tends to mat and show traffic lanes in the busiest paths first, and stains or pet odors are usually what finally send it out. LVP resists scuffs and scratches according to its wear layer, and a thicker wear layer holds up better in busy homes. Heavy furniture can still dent it and grit dragged across it can scratch it, so felt pads and doormats help.`,
+          `One practical difference: if a few LVP planks get damaged, click-lock planks can often be replaced individually, especially if you kept spares. A damaged section of carpet is harder to patch invisibly. Our post on <a href="/blog/when-to-replace-carpet-okc/">signs it is time to replace carpet</a> covers what wear to watch for.`,
+        ],
+      },
+      {
+        heading: 'Cost and installation',
+        paragraphs: [
+          `Both carpet and LVP come in a wide range of quality and price, so the totals can overlap. What actually moves the number is the product grade, the pad or underlayment, subfloor prep, removal of the old floor, stairs and the square footage. We do not quote prices without measuring, because those details change the total. Our guides to <a href="/blog/carpet-installation-cost-okc/">carpet installation cost</a> and <a href="/blog/flooring-installation-cost-okc/">what affects flooring installation cost</a> explain what belongs on an itemized quote.`,
+          `Both install quickly. Most whole-home carpet installs finish in one day, and we offer next-day installation on most in-stock carpet. Most whole-home click-lock LVP installs finish in one to two days, and the floor is walkable as soon as the last plank locks in. LVP can often float right over existing flat tile or sheet vinyl, which saves tear-out. Most OKC homes sit on concrete slabs, and both floors need that slab checked first: LVP needs it flat so the locking joints hold, and carpet over concrete needs the right pad and tack strip.`,
+        ],
+      },
+      {
+        heading: 'Room by room: where each one makes sense',
+        paragraphs: [
+          `Here is how it usually plays out in Oklahoma City homes. Every house is different, and how your household lives matters more than any rule.`,
+        ],
+        bullets: [
+          'Kitchen, bathrooms and laundry room: LVP, because water is a matter of when, not if',
+          'Entryway and mudroom: LVP, for red-dirt mud, wet boots and storm-season tracking',
+          'Living room and open main floor: LVP in most busy households, often with an area rug',
+          'Bedrooms: carpet for warmth and quiet, or LVP for allergy sufferers and pet owners',
+          "Playroom or bonus room: carpet for floor play, LVP if it doubles as a craft or snack space",
+          'Stairs: carpet for grip, softness and quiet; LVP treads for a cleaner, more modern look',
+          'Rental properties: LVP in most rooms, since it survives turnovers and cleans up between tenants',
+        ],
+      },
+      {
+        heading: 'Can you mix carpet and LVP in the same house?',
+        paragraphs: [
+          `Yes, and it is one of the most common layouts we install. The key is planning where one floor stops and the other starts. The change usually lands at a bedroom doorway, with a transition strip sized for the height difference between the carpet and the plank. Keeping the change at a door, rather than in the middle of an open room, makes it look intentional.`,
+          `Coordinating colors helps too: a neutral carpet that sits comfortably next to the tone of the LVP keeps the house feeling connected. Our posts on <a href="/blog/same-flooring-throughout-house-okc/">using the same flooring throughout the house</a> and <a href="/blog/flooring-transitions-baseboards-okc/">transitions and baseboards</a> cover the details.`,
+        ],
+      },
+      {
+        heading: 'See both in your own home before you decide',
+        paragraphs: [
+          `Carpet and LVP look different under your own lighting, next to your own walls and furniture, than they do in a store. That is why we bring the samples to you. <a href="/book/">Book a free in-home estimate</a> and we will measure, show you <a href="/services/carpet/">carpet</a> and <a href="/services/vinyl-click/">luxury vinyl plank</a> side by side in the rooms you are planning, and give you an itemized quote.`,
+          `Our crew moves the furniture, we price-match the same or similar material on a written quote, and our <a href="/warranty/">lifetime installation warranty</a> covers our workmanship for as long as you own your home. 0% financing for 24 months is available.`,
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is carpet or luxury vinyl plank better for a house with pets?',
+        a: 'For main living areas, LVP is usually the easier choice because it is waterproof and accidents wipe up from the surface. Carpet can still work well in bedrooms, especially pet-rated lines like SmartStrand, PetProof and LifeProof, which carry lifetime pet stain and odor warranties, over a moisture-barrier pad.',
+      },
+      {
+        q: 'Which is cheaper, carpet or LVP?',
+        a: 'It depends on the product grade, pad or underlayment, subfloor prep, removal of the old floor and stairs. Both come in a wide price range and the totals often overlap, which is why we measure first and give an itemized quote rather than a per-square-foot guess.',
+      },
+      {
+        q: 'Is LVP colder than carpet in winter?',
+        a: 'Yes, any hard floor feels cooler underfoot than carpet. Rigid-core LVP over a good underlayment feels warmer than older thin vinyl, WPC feels a little warmer than SPC, and an area rug in sitting areas makes a big difference.',
+      },
+      {
+        q: 'Should bedrooms have carpet or LVP?',
+        a: 'Carpet is still the most popular bedroom floor because it is warm, soft and quiet. LVP makes more sense in bedrooms for allergy sufferers, homes with pets that have accidents, or anyone who prefers a hard floor with a rug.',
+      },
+      {
+        q: 'Can carpet and luxury vinyl plank be installed in the same house?',
+        a: 'Yes. A common layout is LVP across the main floor and wet rooms with carpet in the bedrooms. The change usually happens at a doorway with a transition strip sized for the height difference, so it looks intentional.',
+      },
+    ],
+    related: [
+      { label: 'Carpet flooring & installation', href: '/services/carpet/' },
+      { label: 'Luxury vinyl plank (click-lock)', href: '/services/vinyl-click/' },
+      { label: 'Best flooring for bedrooms', href: '/blog/best-flooring-for-bedrooms-okc/' },
+      { label: 'What carpet installation costs in OKC', href: '/blog/carpet-installation-cost-okc/' },
+      { label: 'Book a free in-home estimate', href: '/book/' },
+    ],
+    metaTitle: 'Carpet vs. Luxury Vinyl Plank in OKC | Floors To You',
+    metaDescription:
+      'Carpet vs. luxury vinyl plank for Oklahoma City homes: comfort, pets, cleaning, allergies, durability and cost compared, plus which floor fits each room.',
   },
 ];
 
