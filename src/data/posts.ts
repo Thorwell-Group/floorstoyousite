@@ -2442,7 +2442,7 @@ export const posts: Post[] = [
         heading: 'Click-lock floating: the whole-home default',
         paragraphs: [
           `Click-lock LVP has a rigid SPC or WPC core with a milled locking edge. Planks snap to each other and rest on the subfloor without adhesive. The finished floor floats as a single sheet, held in place by its own weight and the trim at the edges.`,
-          `It is the fastest install we do. Most whole-home click-lock jobs in Oklahoma City finish in one to two days, and you can walk on it and move furniture back the moment the last plank locks in. It floats over existing tile, sheet vinyl or plywood as long as the surface is flat, which often saves a full day of demolition and a dumpster. Our <a href="/services/vinyl-click/">luxury vinyl plank</a> page covers the product lines.`,
+          `It is the fastest install we do. Most whole-home click-lock jobs in Oklahoma City finish in one to two days, and you can walk on it and move furniture back the moment the last plank locks in. It floats over existing tile, sheet vinyl or plywood as long as the surface is flat, which often saves a full day of demolition and a dumpster. Our guide to <a href="/blog/install-new-flooring-over-existing-floor-okc/">going over existing floors</a> covers when that works. Our <a href="/services/vinyl-click/">luxury vinyl plank</a> page covers the product lines.`,
         ],
         bullets: [
           'Best for: whole-home installs, bedrooms and living areas, going over existing floors, tight timelines',
@@ -2777,7 +2777,7 @@ export const posts: Post[] = [
       {
         heading: 'Going over an existing floor',
         paragraphs: [
-          `Laminate can float over existing tile, sheet vinyl or plywood as long as the surface is flat, intact and dry, and that saves the cost and mess of demolition. Wide grout lines in old tile are filled so they do not telegraph through. Laminate should not go over carpet, cushioned vinyl or another floating floor.`,
+          `Laminate can float over existing tile, sheet vinyl or plywood as long as the surface is flat, intact and dry, and that saves the cost and mess of demolition. Wide grout lines in old tile are filled so they do not telegraph through. Laminate should not go over carpet, cushioned vinyl or another floating floor. Our guide to <a href="/blog/install-new-flooring-over-existing-floor-okc/">installing new flooring over existing floors</a> covers each case.`,
           `Adding a floor on top of a floor raises the height, so we check door clearance, the gap under kitchen appliances, and the transition to adjacent rooms before recommending it. A dishwasher that fits today can be trapped under a countertop by a new floor installed in front of it.`,
         ],
       },
@@ -6252,6 +6252,135 @@ export const posts: Post[] = [
     metaTitle: 'Carpet vs. Luxury Vinyl Plank in OKC | Floors To You',
     metaDescription:
       'Carpet vs. luxury vinyl plank for Oklahoma City homes: comfort, pets, cleaning, allergies, durability and cost compared, plus which floor fits each room.',
+  },
+  {
+    slug: 'install-new-flooring-over-existing-floor-okc',
+    title: 'Can You Install New Flooring Over Existing Floors? What Works and What Has to Come Out',
+    category: 'How It Works',
+    excerpt:
+      'Sometimes a new floor can go right over the old one and save the mess of tear-out. Sometimes that is a mistake you pay for twice. Here is how to tell, floor by floor.',
+    hero: '/images/photos/laminate/laminate-vinyl.webp',
+    heroAlt: 'Wood-look plank flooring running through an open living room and kitchen',
+    datePublished: '2026-12-02',
+    dateModified: '2026-12-02',
+    readMinutes: 7,
+    intro:
+      `Tearing out an old floor is loud, dusty and adds labor to the quote, so it is natural to ask whether the new floor can just go on top. Sometimes it can. Click-lock luxury vinyl plank and laminate are both made to float over a flat, solid surface, and that surface can be an old floor. Other times, covering the old floor hides a problem or creates a new one. The answer depends on what is down now, what you want to put over it, and what shape the old floor is in.`,
+    sections: [
+      {
+        heading: 'The short answer',
+        paragraphs: [
+          `You can often float click-lock <a href="/services/vinyl-click/">luxury vinyl plank</a> or <a href="/services/laminate/">laminate</a> over existing tile or thin sheet vinyl, as long as that floor is flat, firmly attached, dry and not cushioned. Carpet, cushioned vinyl and any floating floor have to come out first. If the room has had a leak or a moisture problem, we recommend taking the old floor out no matter what it is, so someone can see what is underneath.`,
+          `Whatever the old floor is, the new one is only as good as the surface under it. Covering a bad floor does not fix it.`,
+        ],
+      },
+      {
+        heading: 'The four tests an old floor has to pass',
+        paragraphs: [
+          `Before we suggest going over an existing floor, it needs to pass all four of these. One failure is usually enough to change the plan.`,
+        ],
+        bullets: [
+          'Flat: no dips, humps or raised tile edges beyond what the new floor allows, because a plank that bridges a low spot flexes until its locking joint wears out',
+          'Firmly attached: no loose or hollow tiles, curling vinyl edges or boards that move underfoot',
+          'Dry: no history of leaks, no soft spots, and no moisture problem in the slab',
+          'Room for the height: doors, appliances and the floors next door all have to work with a thicker floor',
+        ],
+      },
+      {
+        heading: 'Over ceramic or porcelain tile',
+        paragraphs: [
+          `Tile is the floor people most want to leave in place, because removing it is slow, loud and dusty. The good news is that sound tile can be a solid base. Rigid-core click vinyl and laminate can both float over tile that is flat, intact and well bonded. SPC, the densest vinyl core, hides minor imperfections best.`,
+          `The details matter. Wide or deep grout lines are filled first so they do not show through the new floor over time. Loose or cracked tiles have to be dealt with, not covered. Glue-down vinyl over tile is possible, but it usually needs a skim coat because the planks are thin enough to show what is under them. New tile over old tile can sometimes be done, but taking the old tile out usually gives a better and longer-lasting result. Our guide to <a href="/blog/tile-floor-installation-okc/">tile floor installation</a> explains the process.`,
+        ],
+      },
+      {
+        heading: 'Over sheet vinyl or old glued-down vinyl',
+        paragraphs: [
+          `A single layer of thin sheet vinyl that is flat and tightly bonded can usually stay under a floating floor. Cushioned vinyl cannot. The soft backing lets the planks move up and down, and that movement breaks the locking joints. Several layers of old vinyl stacked on each other can have the same problem.`,
+          `One safety note for older houses: some vinyl flooring, tile and black adhesive from past decades contains asbestos. You cannot tell by looking. Do not sand, scrape or pull up an older vinyl floor until it has been tested. If it does contain asbestos, leaving it intact and covering it may be an option, and any removal should be handled by a qualified abatement contractor.`,
+        ],
+      },
+      {
+        heading: 'Over hardwood or engineered wood',
+        paragraphs: [
+          `A floating floor can often go over a nailed-down wood floor that is flat and solid, with loose or squeaking boards fastened first. A squeak does not go away because a new floor was laid over it. Wood that is cupped, soft or moving may have a moisture problem that has to be found before anything covers it. Our post on <a href="/blog/hardwood-floor-gaps-cupping-oklahoma/">why wood floors gap and cup in Oklahoma</a> covers what to look for.`,
+          `It is also worth asking whether you want to cover it at all. Real hardwood with a worn finish may be a candidate for refinishing. We will tell you honestly which way makes more sense once we have seen it.`,
+        ],
+      },
+      {
+        heading: 'Over carpet, laminate or another floating floor',
+        paragraphs: [
+          `These have to come out. Carpet and pad are far too soft to support locking planks. A floating floor should not go over another floating floor either, because both layers move and the bottom one gives the top one nothing solid to rest on. We would not lay new carpet over old carpet, either.`,
+          `Fortunately, these are the easy ones. Carpet pulls up quickly, and click-lock floors unlock and lift out. Glued-down material and tile are where removal takes real time.`,
+        ],
+      },
+      {
+        heading: 'The height problem people forget',
+        paragraphs: [
+          `Every layer you leave in place raises the new floor. That is where a good idea on paper turns into a problem on install day. These are worth checking first:`,
+        ],
+        bullets: [
+          'Doors: interior doors may need trimming, and exterior doors may not have room to spare',
+          'Dishwasher: a thicker floor in front of it can trap it under the countertop, so it cannot slide out for service',
+          'Refrigerator and range: the clearance under cabinets above them gets smaller',
+          'Next-door floors: a taller floor needs a reducer, and a big step at a doorway is a trip hazard',
+          'Stairs: a higher landing changes the height of the first or last step',
+        ],
+      },
+      {
+        heading: 'When tear-out is the better choice',
+        paragraphs: [
+          `Going over saves demolition. Tear-out lets us see the subfloor. In a bathroom, a laundry room or anywhere with past water damage, that view is usually worth more than the savings, because the subfloor is where trouble hides. Our guide to <a href="/blog/replacing-floors-after-water-damage-okc/">replacing floors after water damage</a> covers what to check.`,
+          `Slabs are the other reason. Most Oklahoma City homes sit on concrete, and <a href="/blog/oklahoma-clay-soil-and-your-floors/">our clay soil</a> can move it. Cracked tile that follows a line across the room can be a sign that the slab below has moved. Covering it leaves the cause in place. With the old floor out, high spots can be ground down, low spots filled and moisture measured, which our <a href="/blog/subfloor-prep-okc/">subfloor prep guide</a> walks through. Removing the old floor also helps keep your heights close to what they were, which makes doors, appliances and transitions simpler.`,
+        ],
+      },
+      {
+        heading: 'Does going over the old floor save money?',
+        paragraphs: [
+          `It can. Skipping demolition saves labor and haul-away, and the saving tends to be largest with tile and glued-down floors. But filling grout lines, leveling, trimming doors and adding reducers all take time too, so the gap may be smaller than it looks. A good quote shows removal and prep clearly so you can compare both ways. Our guide to <a href="/blog/flooring-installation-cost-okc/">what affects flooring installation cost</a> shows what to look for.`,
+          `The expensive version is covering a floor that should have come out, then paying to remove two floors when the new one fails.`,
+        ],
+      },
+      {
+        heading: 'We will tell you which one your floor needs',
+        paragraphs: [
+          `This is hard to judge from a photo and much easier to judge in person. <a href="/book/">Book a free in-home estimate</a> and we will look at the old floor, check how the new height works at doors and adjoining rooms, and show you samples in the room. You get an itemized quote, and we will tell you whether the old floor should stay or go, and why.`,
+          `Our crew handles the furniture, prep, install, baseboards and cleanup, and 0% financing for 24 months is available. Our workmanship is backed by a <a href="/warranty/">lifetime installation warranty</a>; the full terms are on that page.`,
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Can you put luxury vinyl plank over tile?',
+        a: 'Often, yes. Rigid-core click-lock vinyl can float over tile that is flat, dry and firmly attached. Wide grout lines are filled first so they do not show through, and the added height has to clear doors and appliances.',
+      },
+      {
+        q: 'Can you install vinyl plank or laminate over carpet?',
+        a: 'No. Carpet and pad are too soft to support the locking joints, so the planks flex and separate. Carpet has to come out first, and it is one of the quickest floors to remove.',
+      },
+      {
+        q: 'Can you put a floating floor over another floating floor?',
+        a: 'We do not recommend it. Both layers move, and the bottom floor does not give the top one a solid base. The old floating floor should be removed so the new one rests on a solid surface.',
+      },
+      {
+        q: 'Can new flooring go over old sheet vinyl?',
+        a: 'Usually, if it is a single thin layer that is flat and tightly bonded. Cushioned vinyl has to come out. In an older home, have the vinyl tested for asbestos before anyone sands, scrapes or removes it.',
+      },
+      {
+        q: 'Is it cheaper to install new flooring over the old floor?',
+        a: 'It can be, because you skip demolition and haul-away. Filling grout, leveling, trimming doors and adding transitions can offset part of the saving, so compare an itemized quote both ways.',
+      },
+    ],
+    related: [
+      { label: 'Luxury vinyl plank (click-lock)', href: '/services/vinyl-click/' },
+      { label: 'Laminate flooring', href: '/services/laminate/' },
+      { label: 'Subfloor prep in OKC', href: '/blog/subfloor-prep-okc/' },
+      { label: 'Transitions, baseboards and quarter round', href: '/blog/flooring-transitions-baseboards-okc/' },
+      { label: 'Book a free in-home estimate', href: '/book/' },
+    ],
+    metaTitle: 'New Flooring Over Existing Floors in OKC | Floors To You',
+    metaDescription:
+      'Can new flooring go over tile, vinyl, hardwood or carpet? What works, what has to come out, and the height and moisture checks OKC homes need first.',
   },
 ];
 
