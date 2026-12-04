@@ -549,7 +549,7 @@ export const posts: Post[] = [
       {
         heading: 'Is laminate right for your OKC home?',
         paragraphs: [
-          'If you are flooring dry living spaces and want the most realistic wood look for the money — especially in a busy household with kids or pets — laminate is one of the smartest values on the market. If you need one floor that runs through wet rooms too, waterproof vinyl is the safer whole-home choice, and many homeowners simply use laminate in the dry areas and vinyl in the wet ones.',
+          'If you are flooring dry living spaces and want the most realistic wood look for the money — especially in a busy household with kids or pets — laminate is one of the smartest values on the market. If you need one floor that runs through wet rooms too, waterproof vinyl is the safer whole-home choice, and many homeowners simply use laminate in the dry areas and vinyl in the wet ones. If you are deciding between laminate and real wood, our <a href="/blog/laminate-vs-hardwood-okc/">laminate vs. hardwood</a> guide compares the two.',
           'The easiest way to decide is to see a few laminate samples on your own floor next to the alternatives. We bring them to you as part of a free in-home estimate — you can <a href="/book/">book a visit here</a> and compare in your own rooms before you commit.',
         ],
       },
@@ -570,6 +570,7 @@ export const posts: Post[] = [
     ],
     related: [
       { label: 'Laminate installation in OKC', href: '/blog/laminate-flooring-installation-okc/' },
+      { label: 'Laminate vs. hardwood', href: '/blog/laminate-vs-hardwood-okc/' },
       { label: 'Laminate flooring installation', href: '/services/laminate/' },
       { label: 'Waterproof click-lock LVP', href: '/services/vinyl-click/' },
       { label: 'What affects flooring installation cost', href: '/blog/flooring-installation-cost-okc/' },
@@ -655,6 +656,7 @@ export const posts: Post[] = [
       { label: 'Engineered wood installation', href: '/services/engineered-wood/' },
       { label: 'Waterproof click-lock LVP', href: '/services/vinyl-click/' },
       { label: 'Best flooring for Oklahoma’s climate', href: '/blog/best-flooring-oklahoma-climate/' },
+      { label: 'Laminate vs. hardwood', href: '/blog/laminate-vs-hardwood-okc/' },
       { label: 'Book a free in-home estimate', href: '/book/' },
     ],
     metaTitle: 'Hardwood vs. Luxury Vinyl for OKC Homes | Floors To You OKC',
@@ -6381,6 +6383,137 @@ export const posts: Post[] = [
     metaTitle: 'New Flooring Over Existing Floors in OKC | Floors To You',
     metaDescription:
       'Can new flooring go over tile, vinyl, hardwood or carpet? What works, what has to come out, and the height and moisture checks OKC homes need first.',
+  },
+  {
+    slug: 'laminate-vs-hardwood-okc',
+    title: 'Laminate vs. Hardwood: Which Is Right for Your OKC Home?',
+    category: 'Comparison',
+    excerpt:
+      'Laminate looks like wood for less money. Hardwood is wood, and it can be refinished. Here is how the two really compare on looks, water, wear, cost and resale in an Oklahoma City home.',
+    hero: '/images/photos/hardwood/hardwoodhome.webp',
+    heroAlt: 'Oak hardwood flooring in a bright living room with tall windows and a fireplace',
+    datePublished: '2026-12-04',
+    dateModified: '2026-12-04',
+    readMinutes: 7,
+    intro:
+      `Laminate and hardwood can look almost the same from across a room, and that is exactly why the choice is confusing. One is a photograph of wood on a fiberboard core, and the other is real timber. That difference shows up in how each floor handles water, scratches, Oklahoma's humidity swings and the years ahead. This guide compares them point by point so you can decide which one belongs in your home, or whether you need both.`,
+    sections: [
+      {
+        heading: 'What each floor is made of',
+        paragraphs: [
+          `<a href="/services/laminate/">Laminate</a> is a layered plank: a high-density fiberboard (HDF) core, a printed image of wood on top and a clear, hard wear layer over that. The planks click together and float over the subfloor without glue or nails.`,
+          `Hardwood is real wood. Solid hardwood is one piece of timber from top to bottom. <a href="/services/engineered-wood/">Engineered wood</a> has a real wood top layer bonded to a stable plywood core. In Oklahoma City, where most homes sit on a concrete slab, engineered wood is usually the practical way to get real wood, because solid hardwood cannot be nailed to concrete and moves more with the seasons. When this post says "hardwood," it means both kinds unless it says otherwise.`,
+        ],
+      },
+      {
+        heading: 'Looks and feel',
+        paragraphs: [
+          `Good laminate is convincing. The printed image is photographed from real boards, and better lines add embossed texture that follows the grain you see. Most people cannot pick it out from a few feet away. Up close, a pattern can repeat across planks, and the surface feels a little harder and more uniform than wood.`,
+          `Real wood has grain that never repeats, color that deepens with age and a warmth underfoot that is hard to copy. If the floor is the centerpiece of a formal living or dining room, that character is usually what people are paying for. Our guide to <a href="/blog/oak-vs-hickory-vs-walnut-vs-maple-hardwood-okc/">choosing a hardwood species</a> covers how oak, hickory, walnut and maple differ.`,
+        ],
+      },
+      {
+        heading: 'Water and humidity',
+        paragraphs: [
+          `Neither floor wants standing water. Laminate's fiberboard core can swell if water sits in the seams. Many current laminates are rated to resist spills for a set number of hours, but that is not the same as waterproof. Hardwood can stain, cup or warp when it gets wet, and a real leak can ruin it.`,
+          `Humidity is where they differ. Wood takes on and gives off moisture, so a wood floor can show small gaps in our dry winters and cup slightly in humid summers. Engineered wood moves much less than solid. Laminate is far less affected by seasonal humidity, although it still needs an expansion gap at the walls. Our post on <a href="/blog/hardwood-floor-gaps-cupping-oklahoma/">why wood floors move in Oklahoma</a> explains what is normal.`,
+          `For full bathrooms, laundry rooms and anywhere water is a real risk, we usually point people to <a href="/services/vinyl-click/">waterproof luxury vinyl plank</a> instead of either one.`,
+        ],
+        bullets: [
+          'Bathrooms, laundry rooms, mudrooms: luxury vinyl or tile, not laminate or hardwood',
+          'Kitchens: either can work with prompt cleanup, but vinyl is the safer pick',
+          'Living rooms, dining rooms, bedrooms, hallways: both work well',
+        ],
+      },
+      {
+        heading: 'Scratches, dents and daily wear',
+        paragraphs: [
+          `Day to day, laminate is the tougher surface. Its wear layer is hard and resists scratches from pet claws, grit and sliding chairs better than a wood finish does. Laminate is graded by an AC rating, and an AC4 plank is made for busy homes and light commercial use.`,
+          `Hardwood is softer and will collect scratches and dents over time, more so with softer species and active dogs. Many people like how that wear looks on wood. Laminate also takes a dropped pan better, but when a laminate plank is damaged, it is replaced, not repaired.`,
+        ],
+      },
+      {
+        heading: 'The big difference: refinishing',
+        paragraphs: [
+          `This is hardwood's biggest advantage. When a wood floor gets worn, it can be sanded and refinished to remove the scratches, and you can change the stain color at the same time. Solid hardwood can be refinished many times. Engineered wood can usually be refinished a few times, depending on how thick its wood top layer is.`,
+          `Laminate cannot be sanded or refinished. When its wear layer is worn through or its look goes out of style, the floor is replaced. That is a big part of why hardwood lasts longer, and also why it costs more up front.`,
+        ],
+      },
+      {
+        heading: 'Cost and installation',
+        paragraphs: [
+          `Laminate almost always costs less, both for the material and the labor. It floats over an underlayment, often goes in quickly, and can sometimes go right over a flat existing floor, as our guide to <a href="/blog/install-new-flooring-over-existing-floor-okc/">installing over existing floors</a> explains. Hardwood costs more to buy and takes more time and skill to install, whether it is glued to a slab, nailed to plywood or floated.`,
+          `Your total also depends on square footage, removing the old floor, subfloor prep, stairs and trim, not just the floor you choose. Our post on <a href="/blog/flooring-installation-cost-okc/">what affects flooring installation cost in OKC</a> walks through each one. We give you an itemized quote, so you can compare laminate and hardwood for the same rooms side by side.`,
+        ],
+      },
+      {
+        heading: 'Resale value',
+        paragraphs: [
+          `Real hardwood is a feature many buyers look for, and it often shows up by name in listings. That tends to matter more in higher-priced homes and in the main living areas. Quality laminate still reads as a clean, modern wood look and is a big step up from worn carpet, which is why it is a common choice for rentals and for updates before a sale. If you are planning to sell soon, our post on <a href="/blog/new-flooring-before-selling-home-okc/">replacing flooring before selling</a> can help you decide how much to spend.`,
+        ],
+      },
+      {
+        heading: 'Quick comparison',
+        paragraphs: [`Here is the short version, side by side.`],
+        bullets: [
+          'Lower cost: laminate',
+          'Scratch resistance: laminate',
+          'Real wood look and feel: hardwood',
+          'Can be refinished: hardwood (laminate cannot)',
+          'Handles seasonal humidity: laminate, then engineered wood',
+          'Resale appeal: hardwood',
+          'Wet rooms: neither; choose luxury vinyl or tile',
+        ],
+      },
+      {
+        heading: 'How to choose',
+        paragraphs: [
+          `Choose laminate if you want a good-looking wood floor for less, you have kids or pets that are hard on floors, the space is a rental or a room you may redo in a few years, or you want the job done quickly.`,
+          `Choose hardwood if you want real wood, you plan to stay in the home a long time, you would like to refinish the floor someday instead of replacing it, or you are flooring the main living areas of a home where buyers expect wood.`,
+          `Many homes use both: hardwood in the living and dining rooms, laminate in bedrooms or a bonus room, and waterproof vinyl in the kitchen, baths and laundry room. Our post on <a href="/blog/same-flooring-throughout-house-okc/">using the same flooring throughout the house</a> covers how to make that look planned.`,
+        ],
+      },
+      {
+        heading: 'Compare them in your own home',
+        paragraphs: [
+          `Seeing samples in your own light makes the choice much easier. <a href="/book/">Book a free in-home estimate</a> and we will bring laminate and hardwood samples to your home, check your subfloor and give you an itemized quote for each one.`,
+          `Our crew handles furniture moving, prep, installation, baseboards and cleanup, and 0% financing for 24 months is available. Our workmanship is backed by a <a href="/warranty/">lifetime installation warranty</a>; the full terms are on that page.`,
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is laminate cheaper than hardwood?',
+        a: 'Yes, almost always. Laminate costs less to buy and usually less to install because it floats over an underlayment. Your total also depends on square footage, removal of the old floor and subfloor prep, so compare itemized quotes for the same rooms.',
+      },
+      {
+        q: 'Which is more scratch resistant, laminate or hardwood?',
+        a: 'Laminate. Its hard wear layer resists scratches from pets, grit and furniture better than a wood finish. Hardwood will scratch and dent more over time, but it can be sanded and refinished, which laminate cannot.',
+      },
+      {
+        q: 'Can laminate flooring be refinished like hardwood?',
+        a: 'No. Laminate has a printed image under its wear layer, so it cannot be sanded. When it is worn out or damaged, the plank or floor is replaced. Hardwood and most engineered wood can be refinished.',
+      },
+      {
+        q: 'Is laminate or hardwood better for a slab home in Oklahoma City?',
+        a: 'Both can work on a slab. Laminate floats over a moisture barrier and handles humidity swings well. For real wood on a slab, engineered wood is usually the better choice than solid hardwood, which cannot be nailed to concrete and moves more with the seasons.',
+      },
+      {
+        q: 'Does hardwood add more resale value than laminate?',
+        a: 'Real hardwood is a feature many buyers look for, especially in the main living areas of higher-priced homes. Quality laminate is still a solid update over worn carpet and is a common choice for rentals and homes being prepared for sale.',
+      },
+    ],
+    related: [
+      { label: 'Laminate flooring', href: '/services/laminate/' },
+      { label: 'Hardwood flooring', href: '/services/hardwood/' },
+      { label: 'Engineered wood flooring', href: '/services/engineered-wood/' },
+      { label: 'LVP vs. laminate', href: '/blog/lvp-vs-laminate-oklahoma/' },
+      { label: 'Hardwood vs. luxury vinyl', href: '/blog/hardwood-vs-luxury-vinyl-okc/' },
+      { label: 'Book a free in-home estimate', href: '/book/' },
+    ],
+    metaTitle: 'Laminate vs. Hardwood for OKC Homes | Floors To You',
+    metaDescription:
+      'Laminate vs. hardwood for Oklahoma City homes: how they compare on looks, water, scratches, refinishing, cost and resale, and which rooms suit each one.',
   },
 ];
 
